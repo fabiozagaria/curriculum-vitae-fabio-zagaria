@@ -9,6 +9,8 @@ Regola fondamentale: **ogni aggiornamento del CV va sempre registrato qui**, con
 
 | Data       | sha256   | File                                                              | Nota                                       |
 | ---------- | -------- | ---- | ---- |
+| 2026-12-01 | 0af9c920 | [CV italiano](./archive/CV_2026-12-01_0af9c920.pdf) | Foto e dominio del portfolio aggiornati. |
+| 2026-12-01 | 012b986f | [CV inglese](./archive/CV_EN_2026-12-01_012b986f.pdf) | Foto e dominio del portfolio aggiornati. |
 | 2026-11-26 | 4a0446d5 | [CV_EN_2026-11-26_4a0446d5.pdf](./archive/CV_EN_2026-11-26_4a0446d5.pdf) | Prima edizione inglese, generata con Career Ops e collegata alla lingua inglese del portfolio. |
 | 2026-11-21 | 8915cc58 | [CV_2026-11-21_8915cc58.pdf](./archive/CV_2026-11-21_8915cc58.pdf) | Progetti full stack e backend (Expense Tracker, JobFlow, AccessDesk, MedTransit in progettazione); PostgreSQL. Generato con Career Ops nel cloud |
 | 2026-11-05 | 8db4d300 | [CV_2026-11-05_8db4d300.pdf](./archive/CV_2026-11-05_8db4d300.pdf) | Versione precedente (pubblicata il 16/11) |
