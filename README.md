@@ -4,7 +4,7 @@
 
 Fabio Zagaria’s résumé is available as a PDF in English and Italian. His portfolio focuses on Java backend development with Spring Boot, PostgreSQL, Angular, and TypeScript.
 
-[English CV](./Fabio_Zagaria_CV_EN.pdf) · [Italian CV](./Fabio_Zagaria_CV.pdf) · [Portfolio](https://fabio-zagaria-portfolio.vercel.app/)
+[English CV](./Fabio_Zagaria_CV_EN.pdf) · [Italian CV](./Fabio_Zagaria_CV.pdf) · [Portfolio](https://fabiozagaria.com/)
 
 **Junior Java Backend Developer** con visione full stack e focus su Java, Spring Boot, API REST, PostgreSQL, Angular e TypeScript.
 
@@ -36,7 +36,7 @@ Tutte le versioni sono conservate, immutabili, in [`archive/`](./archive) e desc
 
 ## Profili professionali
 
-- [Portfolio](https://fabio-zagaria-portfolio.vercel.app/)
+- [Portfolio](https://fabiozagaria.com/)
 - [GitHub](https://github.com/fabiozagaria)
 - [LinkedIn](https://www.linkedin.com/in/fabiozagaria)
 
