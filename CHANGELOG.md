@@ -9,6 +9,8 @@ Regola fondamentale: **ogni aggiornamento del CV va sempre registrato qui**, con
 
 | Data       | sha256   | File                                                              | Nota                                       |
 | ---------- | -------- | ---- | ---- |
+| 2026-12-15 | 82e71f86 | [CV italiano](./archive/CV_2026-12-15_82e71f86.pdf) | Nocturna Parfumes (software proprietario e-commerce, in sviluppo) in testa ai progetti; MedTransit tolto per restare su una pagina; profilo con la disponibilità per collaborazioni su progetto. |
+| 2026-12-15 | fc78e0eb | [CV inglese](./archive/CV_EN_2026-12-15_fc78e0eb.pdf) | Nocturna Parfumes (software proprietario e-commerce, in sviluppo) in testa ai progetti; MedTransit tolto per restare su una pagina; profilo con la disponibilità per collaborazioni su progetto. |
 | 2026-12-01 | 0af9c920 | [CV italiano](./archive/CV_2026-12-01_0af9c920.pdf) | Foto e dominio del portfolio aggiornati. |
 | 2026-12-01 | 012b986f | [CV inglese](./archive/CV_EN_2026-12-01_012b986f.pdf) | Foto e dominio del portfolio aggiornati. |
 | 2026-11-26 | 4a0446d5 | [CV_EN_2026-11-26_4a0446d5.pdf](./archive/CV_EN_2026-11-26_4a0446d5.pdf) | Prima edizione inglese, generata con Career Ops e collegata alla lingua inglese del portfolio. |
