@@ -9,6 +9,8 @@ Regola fondamentale: **ogni aggiornamento del CV va sempre registrato qui**, con
 
 | Data       | sha256   | File                                                              | Nota                                       |
 | ---------- | -------- | ---- | ---- |
+| 2026-12-24 | 19037128 | [CV italiano](./archive/CV_2026-12-24_19037128.pdf) | Per ogni progetto cosa fa, architettura e tecnologie; competenze divise in linguaggi, framework, architettura, database, test e strumenti; Nocturna Parfumes con Angular 21 e Shopify previsti, JobFlow alla 0.1.0, AccessDesk concluso; ruolo cercato, consenso al trattamento dei dati, inglese B1; C++ tolto. Aggiunto l’anno di nascita. |
+| 2026-12-24 | 7a7827ff | [CV inglese](./archive/CV_EN_2026-12-24_7a7827ff.pdf) | Per ogni progetto cosa fa, architettura e tecnologie; competenze divise in linguaggi, framework, architettura, database, test e strumenti; Nocturna Parfumes con Angular 21 e Shopify previsti, JobFlow alla 0.1.0, AccessDesk concluso; ruolo cercato, consenso al trattamento dei dati, inglese B1; C++ tolto. |
 | 2026-12-15 | 82e71f86 | [CV italiano](./archive/CV_2026-12-15_82e71f86.pdf) | Nocturna Parfumes (software proprietario e-commerce, in sviluppo) in testa ai progetti; MedTransit tolto per restare su una pagina; profilo con la disponibilità per collaborazioni su progetto. |
 | 2026-12-15 | fc78e0eb | [CV inglese](./archive/CV_EN_2026-12-15_fc78e0eb.pdf) | Nocturna Parfumes (software proprietario e-commerce, in sviluppo) in testa ai progetti; MedTransit tolto per restare su una pagina; profilo con la disponibilità per collaborazioni su progetto. |
 | 2026-12-01 | 0af9c920 | [CV italiano](./archive/CV_2026-12-01_0af9c920.pdf) | Foto e dominio del portfolio aggiornati. |
