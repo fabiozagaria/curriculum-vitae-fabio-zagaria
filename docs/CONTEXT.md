@@ -1,6 +1,6 @@
 # Contesto tecnico — Curriculum Vitae
 
-Aggiornato il 26 novembre 2026
+Aggiornato il 24 dicembre 2026
 
 ## Ruolo del repository
 Punto di distribuzione pubblico del PDF del curriculum di Fabio Zagaria; non è la sorgente primaria del contenuto.
@@ -26,6 +26,10 @@ I contenuti risiedono nei payload `portfolio-angular/scripts/cv-career-ops.json`
 `archive/` contiene ogni versione del PDF (`CV_AAAA-MM-GG_<sha8>.pdf` e `CV_EN_AAAA-MM-GG_<sha8>.pdf`, immutabili; 12 versioni ricostruite dalla cronologia git il 21 novembre 2026). `CHANGELOG.md` le elenca. Tag `cv-AAAA-MM-GG` sul commit che introduce la versione (`scripts/crea-tag-cv.sh` per quelli storici: dall'ambiente cloud i tag non si possono pubblicare). La data di versione è quella dei contenuti, non del commit.
 
 ## Contenuto corrente
-Expense Tracker e AccessDesk sono i progetti in evidenza. Il profilo include Redis per caching, Docker per containerizzazione e ambienti di sviluppo, test con JUnit, Mockito e test di integrazione Spring Boot, e sviluppo assistito da AI con Claude Code come strumento principale (plugin e skill anche sviluppati in proprio), MCP, ChatGPT e Codex. Il PDF corrente (21 novembre 2026, sha256 `8915cc58`) è allineato al payload: PostgreSQL con Flyway, Testcontainers, GitHub Actions. Progetti: Expense Tracker, JobFlow e AccessDesk in sviluppo, MedTransit in progettazione senza codice. Studio autonomo: prossimo approfondimento: C++. Il Master PC Academy è riportato come Nov 2019 - Mag 2020 (attestato di frequenza). Esperienza, formazione e livelli linguistici devono restare coerenti con il payload Career Ops.
+Versioni del 24 dicembre 2026: italiano `19037128`, inglese `7a7827ff`, identiche ai PDF del portfolio e allineate ai payload.
 
-L’edizione inglese del 26 novembre 2026 (SHA-256 breve `4a0446d5`) traduce il CV italiano del 21 novembre. Il file archiviato coincide con il PDF inglese del portfolio.
+- **Progetti:** Nocturna Parfumes (codice privato, in sviluppo; Angular 21 e Shopify previsti per la prima versione), Expense Tracker (concluso), JobFlow (versione 0.1.0, elaborazione simulata), AccessDesk (progetto di studio concluso). Ogni voce dice cosa fa, l'architettura e le tecnologie.
+- **Competenze:** linguaggi, framework backend, framework frontend, architettura, database, test, strumenti e DevOps, sviluppo assistito da AI. PostgreSQL è indicato come approfondito da autodidatta.
+- **Dati e formazione:** ruolo cercato, italiano madrelingua e inglese B1, consenso al trattamento dei dati. L'anno di nascita compare solo nel CV italiano; data completa, luogo di nascita e indirizzo non vanno inseriti. Il Master P.C. Academy è riportato come Nov 2019 - Mag 2020, con attestato di frequenza.
+
+Le regole complete sui contenuti sono in `docs/CV-DA-RIGENERARE.md` del repository portfolio.

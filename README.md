@@ -40,10 +40,8 @@ Tutte le versioni sono conservate, immutabili, in [`archive/`](./archive) e desc
 - [GitHub](https://github.com/fabiozagaria)
 - [LinkedIn](https://www.linkedin.com/in/fabiozagaria)
 
-## Aggiornamento del 21 novembre 2026
+## Contenuti attuali — 24 dicembre 2026
 
-Il CV presenta Expense Tracker, JobFlow e AccessDesk (in sviluppo) e MedTransit (in progettazione, nessun codice), solo progetti full stack e backend; formazione ed esperienza professionale; competenze backend e dati (PostgreSQL, Flyway, Redis, Docker), frontend, test (JUnit, Mockito, Testcontainers, test di integrazione con Spring Boot), GitHub Actions e sviluppo assistito da strumenti AI, con Claude Code come strumento principale. Il Master in aula di Programmazione Java & Android (P.C. Academy) è indicato come Nov 2019 - Mag 2020, con attestato di frequenza. I livelli linguistici restano italiano madrelingua e inglese B2 in comprensione, B1 in produzione e interazione. Generato con Career Ops in un ambiente cloud, A4 a una pagina.
+Il CV presenta quattro progetti: Nocturna Parfumes (codice privato, in sviluppo), Expense Tracker (concluso), JobFlow (in sviluppo) e AccessDesk (progetto di studio concluso). Per ognuno dice cosa fa, com'è fatto e con quali tecnologie. Le competenze sono divise in linguaggi, framework backend, framework frontend, architettura, database, test, strumenti e sviluppo assistito da AI. Il CV indica anche il ruolo cercato, Junior Java Backend o Full Stack, le lingue (italiano madrelingua, inglese B1) e il consenso al trattamento dei dati personali. Il Master in aula di Programmazione Java & Android (P.C. Academy) è indicato come Nov 2019 - Mag 2020, con attestato di frequenza.
 
-## Edizione inglese del 26 novembre 2026
-
-Prima edizione inglese A4 a una pagina. Riprende esperienza, formazione, progetti, competenze e livelli linguistici dal CV italiano del 21 novembre. [PDF archiviato](./archive/CV_EN_2026-11-26_4a0446d5.pdf)
+Le due edizioni hanno gli stessi contenuti; solo quella italiana riporta l'anno di nascita. Sono generate con Career Ops, in A4 a una pagina. La prima edizione inglese è del 26 novembre 2026 ([PDF archiviato](./archive/CV_EN_2026-11-26_4a0446d5.pdf)).
